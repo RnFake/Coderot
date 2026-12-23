@@ -1,3 +1,6 @@
 <christmas=true>
-<0.3>
+<0.2>
 Beta testing is ongoing btw
+<color=gray>end...</color>
+
+!Press A to start game!
