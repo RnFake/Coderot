@@ -1,3 +1,2 @@
 <christmas=true>
-<update=true>
 Beta testing is ongoing btw
