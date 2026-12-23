@@ -1,6 +1,5 @@
-<halloween=true>
+<christmas=true>
 <0.2>
-Beta testing is ongoing btw bimbim bambam
-<color=grey>end...</color>
+Coderot mmmmhhhh
 
 !Press A to start game!
