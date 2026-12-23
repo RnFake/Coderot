@@ -1,2 +1,3 @@
 <christmas=true>
+<0.2>
 Beta testing is ongoing btw
