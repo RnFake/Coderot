@@ -1,6 +1,6 @@
 <christmas=true>
 <0.2>
 Beta testing is ongoing btw bimbim bambam
-<color=gray>end...</color>
+<color=grey>end...</color>
 
 !Press A to start game!
