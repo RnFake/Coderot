@@ -1,4 +1,4 @@
-<christmas=true>
+<halloween=true>
 <0.2>
 Beta testing is ongoing btw bimbim bambam
 <color=grey>end...</color>
